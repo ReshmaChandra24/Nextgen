@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beauty Parlour Registration</title>
+</head>
+<body>
+    <h1>Rithanya Parlour Registration Form</h1>
+    <form>
+        <!-- Personal Details -->
+        <h2>Personal Details</h2>
+        <label>Full Name:</label>
+        <input type="text" name="name" placeholder="Enter your name">
+        <br><br>
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email">
+        <br><br>
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" placeholder="Enter your phone number">
+        <br><br>
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+        <br><br>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="other"> Other
+        <br><br>
+        <!-- Service Details -->
+        <h2>Choose Your Service</h2>
+        <input type="checkbox" name="service" value="haircut">
+        <label>Haircut</label>
+        <input type="checkbox" name="service" value="facial">
+        <label>Facial</label>
+        <input type="checkbox" name="service" value="manicure">
+        <label>Manicure</label>
+        <input type="checkbox" name="service" value="pedicure">
+        <label>Pedicure</label>
+        <input type="checkbox" name="service" value="makeup">
+        <label>Makeup</label>
+        <br><br>
+        <!-- Appointment -->
+        <h2>Appointment Details</h2>
+        <label>Preferred Date:</label>
+        <input type="date" name="appointment">
+        <br><br>
+        <label>Preferred Time:</label>
+        <input type="time" name="time">
+        <br><br>
+        <label>Preferred Beautician:</label>
+        <select name="beautician">
+            <option value="">Select Beautician</option>
+            <option value="ananya">Ananya</option>
+            <option value="priya">Priya</option>
+            <option value="neha">Neha</option>
+            <option value="any">Any Available Beautician</option>
+        </select>
+        <br><br>
+        <!-- Address -->
+        <h2>Address</h2>
+        <label>Address:</label>
+        <br>
+        <textarea name="address" rows="5" cols="40"
+                  placeholder="Enter your address"></textarea>
+        <br><br>
+        <!-- Buttons -->
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+</body>
+</html>

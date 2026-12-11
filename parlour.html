@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beauty Parlour Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffeef5;
+            margin: 0;
+            padding: 30px;
+        }
+        h1 {
+            text-align: center;
+            color: #c2185b;
+        }
+        form {
+            width: 600px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+        h2 {
+            color: #ad1457;
+            border-bottom: 2px solid #f8bbd0;
+            padding-bottom: 5px;
+        }
+        label {
+            font-weight: bold;
+            color: #444;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="date"],
+        input[type="time"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        input[type="radio"],
+        input[type="checkbox"] {
+            margin-right: 5px;
+        }
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        input[type="submit"] {
+            background-color: #c2185b;
+            color: white;
+        }
+        input[type="reset"] {
+            background-color: #777;
+            color: white;
+        }
+        input[type="submit"]:hover {
+            background-color: #880e4f;
+        }
+        input[type="reset"]:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+    <h1>Beauty Parlour Registration Form</h1>
+    <form>
+        <h2>Personal Details</h2>
+        <label>Full Name:</label>
+        <input type="text" name="name" placeholder="Enter your name">
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email">
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" placeholder="Enter your phone number">
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+        <label>Gender:</label><br><br>
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="other"> Other
+        <h2>Choose Your Service</h2>
+        <input type="checkbox" name="service" value="haircut">
+        <label>Haircut</label>
+        <input type="checkbox" name="service" value="facial">
+        <label>Facial</label>
+        <input type="checkbox" name="service" value="manicure">
+        <label>Manicure</label>
+        <input type="checkbox" name="service" value="pedicure">
+        <label>Pedicure</label>
+        <input type="checkbox" name="service" value="makeup">
+        <label>Makeup</label>
+        <h2>Appointment Details</h2>
+        <label>Preferred Date:</label>
+        <input type="date" name="appointment">
+        <label>Preferred Time:</label>
+        <input type="time" name="time">
+        <label>Preferred Beautician:</label>
+        <select name="beautician">
+            <option value="">Select Beautician</option>
+            <option value="ananya">Ananya</option>
+            <option value="priya">Priya</option>
+            <option value="neha">Neha</option>
+            <option value="any">Any Available Beautician</option>
+        </select>
+        <h2>Address</h2>
+        <label>Address:</label>
+        <textarea name="address" rows="5"
+                  placeholder="Enter your address"></textarea>
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+    </form>
+</body>
+</html>
